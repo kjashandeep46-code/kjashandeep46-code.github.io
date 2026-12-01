@@ -4,12 +4,9 @@
   // ---------------------------------------------------------------------------
   // Configuration — GitHub Pages compatible static form endpoint
   // ---------------------------------------------------------------------------
-  // Uses FormSubmit (https://formsubmit.co) to deliver leads directly to
-  // Kjashandeep46@gmail.com with zero backend server required.
-  // NOTE: On the first live submission from your GitHub Pages domain,
-  // FormSubmit will email Kjashandeep46@gmail.com a one-click activation link.
-  // You can also swap this URL for a Formspree or Web3Forms endpoint anytime.
-  const FORM_ENDPOINT = "https://formsubmit.co/ajax/Kjashandeep46@gmail.com";
+  // Uses FormSubmit (https://formsubmit.co) with an anonymized token so your
+  // email address is never exposed in the public repository or page source.
+  const FORM_ENDPOINT = "https://formsubmit.co/ajax/60f86bb5b52245e913680e73156a9c5a";
   const FALLBACK_EMAIL = "Fleetflow72330@gmail.com";
 
   document.documentElement.classList.add("js-enabled");
