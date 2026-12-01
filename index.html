@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B0A08" />
+    <title>FleetFlow — 24/7 Truck Dispatch for Owner-Operators</title>
+    <meta
+      name="description"
+      content="FleetFlow books the loads, fights for your rate, and handles the paperwork — 24/7 truck dispatch for owner-operators and small fleets. You drive, we dispatch."
+    />
+    <link rel="canonical" href="https://wwwfleetflow.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FleetFlow" />
+    <meta property="og:url" content="https://wwwfleetflow.com/" />
+    <meta property="og:title" content="FleetFlow — 24/7 Truck Dispatch for Owner-Operators" />
+    <meta
+      property="og:description"
+      content="We book the loads, fight for your rate, and handle the paperwork. You drive, we dispatch — your load, our priority."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?q=80&w=1200&auto=format&fit=crop"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FleetFlow — 24/7 Truck Dispatch for Owner-Operators" />
+    <meta
+      name="twitter:description"
+      content="We book the loads, fight for your rate, and handle the paperwork. You drive, we dispatch — your load, our priority."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?q=80&w=1200&auto=format&fit=crop"
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Big+Shoulders+Display:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?q=80&w=1800&auto=format&fit=crop"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain page-shell">
+      <!-- Navigation -->
+      <header class="site-header" id="site-header">
+        <div class="container header-inner">
+          <a href="./" data-testid="nav-logo" class="nav-logo-link" aria-label="FleetFlow home">
+            <img
+              src="./logo-nav.png"
+              alt="FleetFlow Dispatch &amp; Logistics logo — blue semi truck with globe"
+              class="nav-logo-img"
+            />
+          </a>
+          <div class="header-actions">
+            <a
+              data-testid="nav-phone-link"
+              href="tel:+15592065942"
+              class="mono nav-phone"
+            >
+              +1 (559) 206-5942
+            </a>
+            <button
+              type="button"
+              data-testid="nav-request-dispatch-btn"
+              class="btn btn-primary btn-sm"
+              data-open-modal
+            >
+              Request Dispatch
+              <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section class="hero" id="hero">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="container">
+            <div class="hero-grid" id="hero-fade">
+              <div class="hero-copy">
+                <div class="mono eyebrow hero-eyebrow hero-anim" style="--delay: 0.2s;">
+                  <span>Dispatch desk — Sri Ganganagar, IN</span>
+                  <span class="lane-dash-x eyebrow-dash" aria-hidden="true"></span>
+                  <span class="text-accent">Open 24/7</span>
+                </div>
+
+                <h1 class="font-display hero-title">
+                  <span class="hero-line-mask"><span class="hero-line text-bone" style="--delay: 0.30s;">YOU DRIVE.</span></span>
+                  <span class="hero-line-mask"><span class="hero-line text-stroke-accent" style="--delay: 0.45s;">WE DISPATCH.</span></span>
+                  <span class="hero-line-mask"><span class="hero-line text-bone" style="--delay: 0.60s;">YOUR LOAD,</span></span>
+                  <span class="hero-line-mask"><span class="hero-line text-accent" style="--delay: 0.75s;">OUR PRIORITY.</span></span>
+                </h1>
+
+                <p class="hero-subtitle hero-anim-up" style="--delay: 1.15s;">
+                  24/7 truck dispatch for owner-operators and small fleets. We book the loads, fight for
+                  your rate, and bury the paperwork — you keep the wheels turning.
+                </p>
+
+                <div class="hero-ctas hero-anim-up" style="--delay: 1.30s;">
+                  <button
+                    type="button"
+                    data-testid="hero-request-dispatch-btn"
+                    class="btn btn-primary btn-lg"
+                    data-open-modal
+                  >
+                    Request Dispatch
+                    <svg class="icon icon-lg icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </button>
+                  <a
+                    data-testid="hero-whatsapp-btn"
+                    href="https://wa.me/917878803730?text=Hi%20FleetFlow%20%E2%80%94%20I%27m%20an%20owner-operator%20looking%20for%20dispatch."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-lg"
+                  >
+                    <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                    </svg>
+                    WhatsApp us
+                  </a>
+                </div>
+              </div>
+
+              <div class="hero-media hero-anim-media" style="--delay: 0.75s;">
+                <div class="clip-frame hero-frame" id="hero-parallax-frame">
+                  <img
+                    id="hero-parallax-img"
+                    src="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?q=80&w=1800&auto=format&fit=crop"
+                    alt="Blue Kenworth semi truck hauling a flatbed on a wet highway at golden hour"
+                    class="hero-img"
+                  />
+                  <div class="hero-img-scrim" aria-hidden="true"></div>
+                </div>
+                <p class="mono hero-caption">
+                  Load № 0481 — Dallas → Atlanta · On time
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Services Marquee -->
+        <div data-testid="services-marquee" class="marquee-wrap" aria-label="FleetFlow services">
+          <div class="marquee-track animate-marquee">
+            <span class="font-display marquee-item">Dispatch<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item">Rate Negotiation<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item">Load Planning<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item">Paperwork &amp; IFTA<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item">24/7 Support<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item">48 States<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <!-- Duplicate set 2 for seamless loop -->
+            <span class="font-display marquee-item" aria-hidden="true">Dispatch<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Rate Negotiation<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Load Planning<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Paperwork &amp; IFTA<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">24/7 Support<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">48 States<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <!-- Duplicate sets 3 & 4 for ultra-wide screens -->
+            <span class="font-display marquee-item" aria-hidden="true">Dispatch<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Rate Negotiation<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Load Planning<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Paperwork &amp; IFTA<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">24/7 Support<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">48 States<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Dispatch<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Rate Negotiation<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Load Planning<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">Paperwork &amp; IFTA<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">24/7 Support<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+            <span class="font-display marquee-item" aria-hidden="true">48 States<svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg></span>
+          </div>
+        </div>
+
+        <!-- Manifesto / Chapters -->
+        <section id="manifesto" class="container section-chapters">
+          <p class="mono eyebrow reveal">The Manifesto</p>
+          <h2 class="font-display section-heading reveal">Four promises, kept daily.</h2>
+
+          <div class="chapters-list">
+            <article data-testid="chapter-01" class="chapter-row reveal">
+              <div class="chapter-num-col">
+                <span class="font-display text-stroke-bone chapter-num">01</span>
+              </div>
+              <div class="chapter-text-col">
+                <h3 class="font-display chapter-title">We answer at 3 a.m.</h3>
+                <p class="chapter-body">
+                  Freight doesn't sleep and neither do we. Nights, weekends, holidays — a real
+                  dispatcher picks up, not a voicemail.
+                </p>
+              </div>
+            </article>
+
+            <article data-testid="chapter-02" class="chapter-row chapter-row-reversed reveal">
+              <div class="chapter-num-col">
+                <span class="font-display text-stroke-bone chapter-num">02</span>
+              </div>
+              <div class="chapter-text-col">
+                <h3 class="font-display chapter-title">We fight for every dollar.</h3>
+                <p class="chapter-body">
+                  Rate negotiation is the job. We work the boards and the phones so you never haul
+                  cheap freight.
+                </p>
+              </div>
+              <div class="chapter-media-col">
+                <div class="clip-frame chapter-img-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1400&auto=format&fit=crop"
+                    alt="White Scania semi truck driving down an open rural highway"
+                    loading="lazy"
+                    class="chapter-img reveal-scale"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <article data-testid="chapter-03" class="chapter-row reveal">
+              <div class="chapter-num-col">
+                <span class="font-display text-stroke-bone chapter-num">03</span>
+              </div>
+              <div class="chapter-text-col">
+                <h3 class="font-display chapter-title">Paperwork, handled.</h3>
+                <p class="chapter-body">
+                  Rate confirmations, BOLs, invoices, IFTA — organized, filed, and out of your cab
+                  for good.
+                </p>
+              </div>
+              <div class="chapter-media-col">
+                <div class="clip-frame chapter-img-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1400&auto=format&fit=crop"
+                    alt="Distribution warehouse with yellow bins and pallet racks of freight"
+                    loading="lazy"
+                    class="chapter-img reveal-scale"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <article data-testid="chapter-04" class="chapter-row reveal">
+              <div class="chapter-num-col">
+                <span class="font-display text-stroke-bone chapter-num">04</span>
+              </div>
+              <div class="chapter-text-col">
+                <h3 class="font-display chapter-title">One dispatcher. Your name on it.</h3>
+                <p class="chapter-body">
+                  No call centers, no ticket queues. A dedicated dispatcher who knows your lanes,
+                  your truck, and your numbers.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Process / Steps & Stats -->
+        <section class="section-steps">
+          <div class="container steps-inner">
+            <p class="mono eyebrow reveal">The Process</p>
+            <h2 class="font-display section-heading reveal">First call to first load.</h2>
+
+            <div class="steps-grid">
+              <div data-testid="step-1" class="step-card reveal" style="--delay: 0s;">
+                <p class="mono eyebrow text-accent">Step 01</p>
+                <h3 class="font-display step-title">Tell us your lanes</h3>
+                <p class="step-body">
+                  Equipment, home time, preferred lanes. One 15-minute onboarding call and we're rolling.
+                </p>
+              </div>
+              <div data-testid="step-2" class="step-card reveal" style="--delay: 0.12s;">
+                <p class="mono eyebrow text-accent">Step 02</p>
+                <h3 class="font-display step-title">We book &amp; negotiate</h3>
+                <p class="step-body">
+                  Top-market rates from vetted, credit-checked brokers. You approve every load before it's yours.
+                </p>
+              </div>
+              <div data-testid="step-3" class="step-card reveal" style="--delay: 0.24s;">
+                <p class="mono eyebrow text-accent">Step 03</p>
+                <h3 class="font-display step-title">You drive. We track.</h3>
+                <p class="step-body">
+                  Check calls, detention, lumper fees, appointment changes — handled until you're empty.
+                </p>
+              </div>
+            </div>
+
+            <div class="lane-dash-x stats-band reveal">
+              <div class="stats-grid">
+                <div data-testid="stat-24-7-dispatch-coverage">
+                  <p class="font-display stat-value">24/7</p>
+                  <p class="mono stat-label">Dispatch coverage</p>
+                </div>
+                <div data-testid="stat-avg-response-time">
+                  <p class="font-display stat-value">&lt;15 min</p>
+                  <p class="mono stat-label">Avg. response time</p>
+                </div>
+                <div data-testid="stat-loads-booked-monthly">
+                  <p class="font-display stat-value">1,200+</p>
+                  <p class="mono stat-label">Loads booked monthly</p>
+                </div>
+                <div data-testid="stat-states-covered">
+                  <p class="font-display stat-value">48</p>
+                  <p class="mono stat-label">States covered</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact & Footer -->
+        <section id="contact" class="container section-contact">
+          <p class="mono eyebrow reveal">05 — Say the word</p>
+          <h2 class="font-display contact-heading reveal">
+            Ready when
+            <span class="text-stroke-accent block">you are.</span>
+          </h2>
+          <p class="contact-subtitle reveal">
+            One call and your truck never sits again. Reach the dispatch desk directly — no forms
+            required if you'd rather just talk.
+          </p>
+
+          <div class="contact-ctas reveal">
+            <button
+              type="button"
+              data-testid="contact-request-dispatch-btn"
+              class="btn btn-primary btn-lg"
+              data-open-modal
+            >
+              Request Dispatch
+              <svg class="icon icon-lg icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </button>
+            <a
+              data-testid="contact-whatsapp-link"
+              href="https://wa.me/917878803730?text=Hi%20FleetFlow%20%E2%80%94%20I%27m%20an%20owner-operator%20looking%20for%20dispatch."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-lg"
+            >
+              <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>
+              WhatsApp us
+            </a>
+            <a
+              data-testid="contact-phone-link"
+              href="tel:+15592065942"
+              class="font-display contact-phone"
+            >
+              +1 (559) 206-5942
+            </a>
+          </div>
+
+          <div class="contact-details reveal">
+            <div data-testid="contact-address">
+              <p class="mono eyebrow text-accent">HQ</p>
+              <p class="contact-detail-body">
+                FleetFlow Dispatch<br />
+                71 A Block, Ward No 20, Sri Karanpur<br />
+                Sri Ganganagar, Rajasthan 335073, India
+              </p>
+            </div>
+            <div data-testid="contact-hours">
+              <p class="mono eyebrow text-accent">Hours</p>
+              <p class="contact-detail-body">
+                Dispatch desk: 24/7<br />
+                Office: Mon–Fri, 8:00–18:00 IST
+              </p>
+            </div>
+            <div data-testid="contact-email">
+              <p class="mono eyebrow text-accent">Email</p>
+              <a href="mailto:Fleetflow72330@gmail.com" class="contact-email-link">
+                Fleetflow72330@gmail.com
+              </a>
+            </div>
+            <div data-testid="contact-whatsapp">
+              <p class="mono eyebrow text-accent">WhatsApp</p>
+              <a
+                href="https://wa.me/917878803730?text=Hi%20FleetFlow%20%E2%80%94%20I%27m%20an%20owner-operator%20looking%20for%20dispatch."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-email-link"
+              >
+                +91 78788 03730
+              </a>
+            </div>
+          </div>
+
+          <footer class="site-footer">
+            <p class="mono footer-copy">
+              © 2026 FleetFlow Dispatch · Sri Ganganagar, Rajasthan
+            </p>
+            <button type="button" data-testid="back-to-top-btn" id="back-to-top-btn" class="mono back-to-top">
+              Back to top
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m5 12 7-7 7 7" />
+                <path d="M12 19V5" />
+              </svg>
+            </button>
+          </footer>
+        </section>
+      </main>
+
+      <!-- Lead Request Modal -->
+      <div
+        id="lead-modal"
+        data-testid="lead-modal"
+        class="modal-root"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lead-modal-title"
+        hidden
+      >
+        <button
+          type="button"
+          data-testid="lead-backdrop"
+          aria-label="Close form"
+          class="modal-backdrop"
+          data-close-modal
+        ></button>
+
+        <div class="clip-frame modal-panel">
+          <div class="modal-header">
+            <div>
+              <p class="mono eyebrow text-accent">Request Dispatch</p>
+              <h3 id="lead-modal-title" class="font-display modal-title">Let's get you loaded.</h3>
+            </div>
+            <button
+              type="button"
+              data-testid="lead-close-btn"
+              aria-label="Close"
+              class="modal-close-btn"
+              data-close-modal
+            >
+              <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Success State -->
+          <div id="lead-success" data-testid="lead-success" class="modal-state" hidden>
+            <span class="success-badge" aria-hidden="true">
+              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+            </span>
+            <p class="font-display state-title">Request received.</p>
+            <p class="state-body">
+              A dispatcher will call you back shortly. Need us right now? Call
+              <a href="tel:+15592065942" class="text-accent">+1 (559) 206-5942</a>.
+            </p>
+          </div>
+
+          <!-- Error Fallback State -->
+          <div id="lead-error" data-testid="lead-error" class="modal-state" hidden>
+            <p class="font-display state-title">Form didn't go through.</p>
+            <p class="state-body">Reach the dispatch desk directly instead:</p>
+            <div class="error-actions">
+              <a
+                data-testid="lead-error-call-link"
+                href="tel:+15592065942"
+                class="btn btn-primary btn-sm"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                +1 (559) 206-5942
+              </a>
+              <a
+                data-testid="lead-error-whatsapp-link"
+                href="https://wa.me/917878803730?text=Hi%20FleetFlow%20%E2%80%94%20I%27m%20an%20owner-operator%20looking%20for%20dispatch."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                id="lead-error-mailto-link"
+                href="mailto:Fleetflow72330@gmail.com?subject=New%20dispatch%20lead"
+                class="btn btn-outline btn-sm"
+              >
+                Email us
+              </a>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <form id="lead-form" data-testid="lead-form" name="lead" class="lead-form">
+            <p hidden>
+              <label>
+                Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" />
+              </label>
+            </p>
+            <div class="field-group">
+              <label for="lead-name" class="mono field-label">Name</label>
+              <input
+                id="lead-name"
+                name="name"
+                data-testid="lead-name-input"
+                type="text"
+                required
+                placeholder="Your name"
+                class="field-input"
+              />
+            </div>
+            <div class="field-group">
+              <label for="lead-phone" class="mono field-label">Phone</label>
+              <input
+                id="lead-phone"
+                name="phone"
+                data-testid="lead-phone-input"
+                type="tel"
+                required
+                placeholder="(555) 000-0000"
+                class="field-input"
+              />
+            </div>
+            <div class="field-row">
+              <div class="field-group">
+                <label for="lead-mc" class="mono field-label">MC / DOT №</label>
+                <input
+                  id="lead-mc"
+                  name="mc"
+                  data-testid="lead-mc-input"
+                  type="text"
+                  placeholder="MC-123456"
+                  class="field-input"
+                />
+              </div>
+              <div class="field-group">
+                <label for="lead-equipment" class="mono field-label">Equipment</label>
+                <select
+                  id="lead-equipment"
+                  name="equipment"
+                  data-testid="lead-equipment-select"
+                  class="field-input field-select"
+                >
+                  <option value="Dry Van">Dry Van</option>
+                  <option value="Reefer">Reefer</option>
+                  <option value="Flatbed">Flatbed</option>
+                  <option value="Step Deck">Step Deck</option>
+                  <option value="Power Only">Power Only</option>
+                  <option value="Box Truck">Box Truck</option>
+                  <option value="Hotshot">Hotshot</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="lead-message" class="mono field-label">Lanes / notes</label>
+              <textarea
+                id="lead-message"
+                name="message"
+                data-testid="lead-message-input"
+                rows="3"
+                placeholder="Home base, preferred lanes, when you're ready to roll…"
+                class="field-input field-textarea"
+              ></textarea>
+            </div>
+            <button
+              id="lead-submit-btn"
+              data-testid="lead-form-submit-btn"
+              type="submit"
+              class="btn btn-primary btn-submit"
+            >
+              Request Dispatch
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
